@@ -10,6 +10,8 @@
 ### 2- Variaveis java
 https://github.com/amanda2363/yea/blob/main/Main.java
 
+### 3 - Ola Mundo Kotlin e variaveis
+
 `  fun main() {`
     `println("Olá Mundo")`
     `var nome = "Amanda"`
