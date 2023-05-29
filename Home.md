@@ -31,3 +31,11 @@ https://github.com/amanda2363/yea/blob/main/Main.java
   `println (myBoolean)`
   `println (myText)`
 `}`
+
+
+# 29/05/2023
+`fun main() {`
+  `print("Qual é seu nome: ")`
+  `val nome = readLine()!!`
+  `println("Olá " + nome)`
+`}`
