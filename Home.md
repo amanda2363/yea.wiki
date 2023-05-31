@@ -19,6 +19,10 @@ https://github.com/amanda2363/yea/blob/main/Somar.kt
 ### 5 - Condição if else kotlin
 https://github.com/amanda2363/yea/blob/main/qual%20e%20a%20sua%20idade.kt
 
+### 6 - Classes em kotlin:https://github.com/amanda2363/yea/blob/main/Carro.kt
+
+### 7 - Classes em java:https://github.com/amanda2363/yea/blob/main/Class.java
+
 # 29/05/2023
 `fun main() {`
   `print("Qual é seu nome: ")`
