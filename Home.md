@@ -7,17 +7,13 @@
    `}`
  `}`
 
-### 2- Variaveis java
-https://github.com/amanda2363/yea/blob/main/Main.java
+### 2- Variaveis java:https://github.com/amanda2363/yea/blob/main/Main.java
 
-### 3 - Ola Mundo Kotlin e variaveis
-https://github.com/amanda2363/yea/blob/main/main.kt
+### 3 - Ola Mundo Kotlin e variaveis:https://github.com/amanda2363/yea/blob/main/main.kt
 
-### 4 - Operadores matemáticos Kotlin
-https://github.com/amanda2363/yea/blob/main/Somar.kt
+### 4 - Operadores matemáticos Kotlin:https://github.com/amanda2363/yea/blob/main/Somar.kt
 
-### 5 - Condição if else kotlin
-https://github.com/amanda2363/yea/blob/main/qual%20e%20a%20sua%20idade.kt
+### 5 - Condição if else kotlin:https://github.com/amanda2363/yea/blob/main/qual%20e%20a%20sua%20idade.kt
 
 ### 6 - Classes em kotlin:https://github.com/amanda2363/yea/blob/main/Carro.kt
 
