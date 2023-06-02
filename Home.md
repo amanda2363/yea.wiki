@@ -19,6 +19,8 @@
 
 ### 7 - Classes em java:https://github.com/amanda2363/yea/blob/main/Class.java
 
+### 8 - Metodos Java:https://github.com/amanda2363/yea/blob/main/Main.java
+
 # 29/05/2023
 `fun main() {`
   `print("Qual é seu nome: ")`
