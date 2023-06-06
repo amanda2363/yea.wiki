@@ -21,6 +21,8 @@
 
 ### 8 - Metodos Java:https://github.com/amanda2363/yea/blob/main/Main.java
 
+### 9 - Variaveis booleana kotlin:https://github.com/amanda2363/yea/blob/main/funco.kt
+
 # 29/05/2023
 `fun main() {`
   `print("Qual é seu nome: ")`
