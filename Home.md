@@ -23,8 +23,7 @@
 
 ### 9 - Variaveis booleana kotlin:https://github.com/amanda2363/yea/blob/main/funco.kt
 
-### 10 - Funções Kotlin:
-https://github.com/amanda2363/yea/blob/main/main%20(1).kt
+### 10 - Funções Kotlin:https://github.com/amanda2363/yea/blob/main/main%20(1).kt
 
 # 29/05/2023
 `fun main() {`
