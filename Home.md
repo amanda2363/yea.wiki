@@ -25,6 +25,8 @@
 
 ### 10 - Funções Kotlin:https://github.com/amanda2363/yea/blob/main/main%20(1).kt
 
+### 11 - Funções kotlin (passando parâmetros e retornando):https://github.com/amanda2363/yea/blob/main/main.kt
+
 # 29/05/2023
 `fun main() {`
   `print("Qual é seu nome: ")`
