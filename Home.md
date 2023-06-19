@@ -57,3 +57,69 @@
 Em seguida a função readLine()!! solicita digitação do usuário e grava em uma variável
 a calculadora também solicita do usuário para digitar no teclado, mas todo dado digitado pelo usuário é intendido pelo interpretador kotlin como um dado String, ou seja como texto.
 É necessário então transformar o dado String para Int (inteiro) usando a função .toInt() como no exemplo num1.toInt()
+
+
+### 14 Atv 16 -raizes equação
+
+import kotlin.math.*
+
+import kotlin.math.*
+
+     import kotlin.math.*
+
+fun main() {
+  println("Calculo das raizes de uma equação do segundo grau")
+  println("ax²+ bx + c = 0")
+  println("Digite o coeficiente de a: ")
+  var num1 = readLine()!!
+  println("Digite o coeficiente de b: ")
+  var num2 = readLine()!!
+  println("Digite o coeficiente de c: ")
+  var num3 = readLine()!!
+  println("Voce digitou a: " + num1 + ",b: " + num2 + ",c: " + num3)
+  var a = num1.toDouble()
+  var b = num2.toDouble()
+  var c = num3.toDouble()
+
+  println("numeros do tipo Double->a: " + a + ",b: " + b + ",c: " + c)
+  var delta = b * b - (4 * a * c)
+  println("O delta é: " + delta)
+  var raizdelta = sqrt(delta)
+  println("A raiz de delta é: " + raizdelta)
+  var x1 = (-b + raizdelta) / (2 * a)
+  println("x1: " + x1)
+  var x2 = (-b - raizdelta) / (2 * a)
+  println("x2: " + x2)
+}
+import kotlin.math.*
+
+     fun main() {
+       println("Calculo das raizes de uma equação do segundo grau")
+       println("ax²+ bx + c = 0")
+       println("Digite o coeficiente de a: ")
+       var num1 = readLine()!!
+       println("Digite o coeficiente de b: ")
+       var num2 = readLine()!!
+       println("Digite o coeficiente de c: ")
+       var num3 = readLine()!!
+       println("Voce digitou a: " + num1 + ",b: " + num2 + ",c: " + num3)
+       var a = num1.toDouble()
+       var b = num2.toDouble()
+       var c = num3.toDouble()
+
+       println("numeros do tipo Double->a: " + a + ",b: " + b + ",c: " + c)
+       var delta = b * b - (4 * a * c)
+       println("O delta é: " + delta)
+       var raizdelta = sqrt(delta)
+       println("A raiz de delta é: " + raizdelta)
+       var x1 = (-b + raizdelta) / (2 * a)
+       println("x1: " + x1)
+       var x2 = (-b - raizdelta) / (2 * a)
+       println("x2: " + x2)
+     }
+
+
+
+
+
+
