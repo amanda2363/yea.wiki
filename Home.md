@@ -117,7 +117,7 @@ import kotlin.math.*
        var x2 = (-b - raizdelta) / (2 * a)
        println("x2: " + x2)
 
-### Atv 18 
+### Atv 18 = https://github.com/amanda2363/yea/blob/main/main%20(3).kt
 
 
 
