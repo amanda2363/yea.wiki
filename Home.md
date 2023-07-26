@@ -116,9 +116,8 @@ import kotlin.math.*
        println("x1: " + x1)
        var x2 = (-b - raizdelta) / (2 * a)
        println("x2: " + x2)
-     }
 
-
+### Atv 18 
 
 
 
